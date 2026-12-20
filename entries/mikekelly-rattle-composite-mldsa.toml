@@ -3,9 +3,9 @@ name = "rattle-composite-mldsa"
 ecosystem = "rattle"
 kind = "crate"
 category = "crypto-and-security"
-tags = ["composite-signatures", "rfc10073", "ml-dsa", "ed448", "post-quantum", "x509", "signature"]
+tags = ["composite-signatures", "rfc10073", "ml-dsa", "ecdsa", "p384", "ed448", "post-quantum", "x509", "signature"]
 repo = "https://github.com/mikekelly/rattle-composite-mldsa"
-description = "RFC 10073 composite signatures pairing ML-DSA with a classical scheme, starting with MLDSA87-Ed448-SHAKE256 on rattle-mldsa and rattle-ed448: the message representative and layouts are proved, the Ed448 half too, and the ML-DSA half is tested against Appendix E and OpenSSL."
+description = "All three RFC 10073 composites that pair ML-DSA with P-384 ECDSA or Ed448, built on sibling Rattle crates: the message representative, layouts and classical halves are proved, while the ML-DSA halves are tested against Appendix E and OpenSSL."
 platforms = ["linux"]
 
 [build]
