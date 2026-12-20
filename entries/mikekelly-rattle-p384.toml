@@ -3,9 +3,9 @@ name = "rattle-p384"
 ecosystem = "rattle"
 kind = "crate"
 category = "crypto-and-security"
-tags = ["p384", "secp384r1", "ecdh", "nist-curve", "fiat-crypto"]
+tags = ["p384", "secp384r1", "ecdsa", "ecdh", "rfc6979", "nist-curve", "fiat-crypto"]
 repo = "https://github.com/mikekelly/rattle-p384"
-description = "P-384 ECDH using fiat-crypto's field and AUCurves' complete RCB formulas. Validation, encodings and the fixed 4-bit window are proved against a projective spec, and against the affine SEC 1 spec under named group-law hypotheses. ECDSA in progress."
+description = "Key agreement and SHA-384 signatures on P-384, using fiat-crypto's fields and AUCurves' complete RCB formulas, with RFC 6979 nonces and strict DER. Proved against a projective spec, and against affine FIPS 186-5/SEC 1 specs under named group-law hypotheses."
 platforms = ["linux"]
 
 [build]
