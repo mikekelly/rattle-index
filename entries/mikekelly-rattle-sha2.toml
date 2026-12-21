@@ -3,9 +3,9 @@ name = "rattle-sha2"
 ecosystem = "rattle"
 kind = "crate"
 category = "crypto-and-security"
-tags = ["sha384", "sha512", "hmac", "sha2", "fips180", "hacl-port"]
+tags = ["sha256", "sha384", "sha512", "hmac", "sha2", "fips180", "hacl-port"]
 repo = "https://github.com/mikekelly/rattle-sha2"
-description = "SHA-384, SHA-512 and their HMACs ported from HACL* via libcrux. One-shot, streaming and HMAC code are verified for all inputs against an AnTT transcription of the F* model, whose message schedule is shown to be FIPS 180-4's."
+description = "HACL*'s SHA-2 family and its HMACs, ported via libcrux: the 256-bit hash as a single call bounded at 2^61-1 bytes, and the 384- and 512-bit hashes in single-call, incremental and keyed forms, each verified against an AnTT transcription of the F* model whose message schedule is shown to be FIPS 180-4's."
 platforms = ["linux"]
 
 [build]
